@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Builder</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Loading Inter and a signature font (Dancing Script) for testimonials -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+    <style>
+        @font-face {
+            font-family: 'PP Mori';
+            src: url('https://webfiles.outportal.ai/PPMori-Semibold.woff2') format('woff2'),
+                 url('https://webfiles.outportal.ai/PPMori-Semibold.woff') format('woff'),
+                 url('https://webfiles.outportal.ai/PPMori-Semibold.ttf') format('truetype');
+            font-weight: 600;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            font-optical-sizing: auto;
+            background-color: #FFFFFF;
+            color: #000;
+            margin: 0;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        .mori-font {
+            font-family: 'PP Mori', sans-serif;
+            font-weight: 600;
+        }
+
+        .signature-font {
+            font-family: 'Dancing Script', cursive;
+        }
+
+        /* Hide scrollbars for the full-screen experience */
+        ::-webkit-scrollbar {
+            display: none;
+        }
+
+        /* Smooth section transitions */
+        section {
+            scroll-margin-top: 100px;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "vite": "https://esm.sh/vite@^7.3.1",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
